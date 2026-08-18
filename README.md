@@ -1,3 +1,5 @@
+
+
 # vue-ramda
 A wrapper for integrating [ramda](http://ramdajs.com/) to [Vuejs](http://vuejs.org)
 
@@ -11,7 +13,7 @@ There are already several excellent libraries with a functional flavor. Typicall
 npm install --save vue-ramda
 ```
 
-Add to you main.js
+Add to your main.js
 ```
 import Vue from 'vue'
 import VueRamda from 'vue-ramda'
